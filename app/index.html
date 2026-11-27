@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DealHunt — Black Friday Deal Finder 2026</title>
+<meta name="description" content="30 real Black Friday and Cyber Monday deals, checked at the store on 27 Nov 2026, with an honest verdict on each one.">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<header class="hero">
+  <div class="hero-inner">
+    <p class="eyebrow">BLACK FRIDAY &middot; CYBER MONDAY &middot; 27&ndash;30 NOV 2026</p>
+    <h1><span class="logo" aria-hidden="true"><svg viewBox="0 0 24 24" width="34" height="34"><path fill="currentColor" d="M21.4 11.6 12.8 3a2 2 0 0 0-1.4-.6H4a2 2 0 0 0-2 2v7.4c0 .5.2 1 .6 1.4l8.6 8.6a2 2 0 0 0 2.8 0l7.4-7.4a2 2 0 0 0 0-2.8ZM6.5 8A1.5 1.5 0 1 1 8 6.5 1.5 1.5 0 0 1 6.5 8Z"/></svg></span> DealHunt</h1>
+    <p class="tagline">Real Black Friday deals, checked at the store — with an honest verdict on each one.</p>
+    <ul class="stats" aria-label="Deal summary">
+      <li><strong>30</strong> deals checked</li>
+      <li><strong>6</strong> stores</li>
+      <li><strong>67%</strong> max discount</li>
+      <li><strong>$4,428</strong> total savings if you bought one of each</li>
+    </ul>
+    <p class="checked-line">All prices read at the named store on <span id="checked-at">27 Nov 2026</span>. Prices can move after that — the store page is the final word.</p>
+  </div>
+</header>
+
+<section class="controls" aria-label="Search and filters">
+  <div class="controls-inner">
+    <label class="search-box">
+      <span class="visually-hidden">Search deals</span>
+      <input id="search" type="search" placeholder="Search a product or store — try “AirPods” or “TV”…" autocomplete="off">
+    </label>
+    <div id="category-chips" class="chips" role="group" aria-label="Category"></div>
+    <div class="selects">
+      <label>Store
+        <select id="store-filter">
+          <option value="all">All stores</option>
+        </select>
+      </label>
+      <label>Min. discount
+        <select id="discount-filter">
+          <option value="0">Any discount</option>
+          <option value="20">20% off or more</option>
+          <option value="40">40% off or more</option>
+          <option value="50">50% off or more</option>
+        </select>
+      </label>
+      <label>Sort by
+        <select id="sort-select">
+          <option value="signal">Best verdict first</option>
+          <option value="discount">Biggest discount</option>
+          <option value="saving">Biggest saving ($)</option>
+          <option value="price">Lowest price</option>
+        </select>
+      </label>
+    </div>
+    <p id="result-count" class="result-count" aria-live="polite"></p>
+  </div>
+</section>
+
+<main id="view" class="view"></main>
+
+<section class="legend" aria-label="How the verdicts work">
+  <h2>How to read the verdict</h2>
+  <dl>
+    <div><dt><span class="badge">NEW LOW</span></dt><dd>Lowest price seen this season — a genuine record low.</dd></div>
+    <div><dt><span class="badge">STRONG PRICE</span></dt><dd>A deep cut well below the usual price — a real bargain.</dd></div>
+    <div><dt><span class="badge">ROUTINE DEAL</span></dt><dd>A modest cut. Worth it only if you wanted this item anyway.</dd></div>
+  </dl>
+  <p>Every deal lists the store, the sale and usual prices, the discount, the exact time the price was read, and the source that showed it. The discount is always computed from the two prices shown, so the numbers add up. Deals are not sponsored and no store paid to be listed.</p>
+</section>
+
+<footer class="footer">
+  <p>DealHunt — an independent deal finder built for Black Friday 2026. Deal data is local to this site; the site makes no network requests. Store links open the store’s own page for that product. Prices were checked on 27 Nov 2026 and may have changed since.</p>
+</footer>
+
+<script type="module" src="./main.js"></script>
+</body>
+</html>
